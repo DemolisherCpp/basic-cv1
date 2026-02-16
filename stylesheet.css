@@ -1,0 +1,70 @@
+.heading h1,
+.heading h2,
+.heading h3,
+.heading h4,
+.heading h5 {
+    margin: 0;
+}
+
+html{
+
+}
+html.darken{
+    background-color: #121212;
+    color: #f0f0f0;
+}
+
+.head{
+    display: flex;
+    align-items: stretch;
+    height: 150px;
+}
+
+.heading{
+    background-color: #F5AFAC;
+    flex-basis: 90%;
+    height:100%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 40px;
+}
+
+.photo{
+    background-image: url("Images/me.png");
+    flex-basis: 7.5%;
+    background-size: cover;
+    aspect-ratio: 1 / 1;
+    border-radius: 10px;
+}
+
+.foot{
+    background-color: #1E2A38;
+    height:100px;
+    display: flex;
+    justify-content: center;
+}
+
+.git{
+    flex-basis: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lnk{
+flex-basis: 50%;
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+
+.lnki{
+    width: 100px;
+}
+
+.giti{
+    width: 100px;
+}
